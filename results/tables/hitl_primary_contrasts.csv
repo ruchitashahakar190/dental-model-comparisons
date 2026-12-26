@@ -1,0 +1,4 @@
+contrast,recall_change_pp,ci95_lower_pp,ci95_upper_pp,holm_p
+Preserve minus stretch,44.78,43.11,46.44,0.0003
+Source restore minus stretch,42.77,41.04,44.44,0.0003
+Training gap reduction,42.06,40.33,43.75,0.0003

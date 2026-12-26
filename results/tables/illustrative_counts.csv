@@ -1,0 +1,4 @@
+cohort,model,confidence,rendering,correct_numbered_matches,reference_instances
+HITL,YOLO11s,0.25,Native panorama,18,21
+HITL,YOLO11s,0.25,Square stretch,6,21
+HITL,YOLO11s,0.25,Source-aspect restoration,13,21

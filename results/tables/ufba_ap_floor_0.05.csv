@@ -1,0 +1,5 @@
+model_policy,observed_ap50,observed_ap50_95,source_aspect_ap50,source_aspect_ap50_95
+YOLO11s,0.234,0.075,0.587,0.141
+YOLOv8s,0.120,0.027,0.584,0.126
+Faster R-CNN stock,0.407,0.134,0.460,0.180
+Faster R-CNN long1024,0.634,0.234,0.551,0.169

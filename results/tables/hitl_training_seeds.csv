@@ -1,0 +1,4 @@
+seed_suffix,gap_reduction_pp,gap_ci95_lower_pp,gap_ci95_upper_pp,native_change_pp,native_ci95_lower_pp,native_ci95_upper_pp
+52,42.06,40.33,43.75,2.10,1.45,2.76
+54,42.70,40.94,44.44,2.23,1.50,2.95
+55,41.99,40.18,43.79,2.42,1.75,3.08

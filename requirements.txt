@@ -1,0 +1,14 @@
+-r requirements-core.txt
+# Standalone Python 3.12 environment. Install torch/torchvision from the cu128
+# wheel index for CUDA 12.8, or choose the matching official CPU wheels.
+torch==2.7.1
+torchvision==0.22.1
+ultralytics==8.4.220
+Pillow==12.3.0
+ImageHash==4.3.2
+matplotlib==3.11.2
+scikit-learn==1.9.1
+requests>=2.32,<3
+PyYAML>=6,<7
+joblib==1.6.0
+opencv-python==5.1.0.95

@@ -1,0 +1,7 @@
+model_policy,native,preserve512,stretch512,oracle_restore512,source_restore512,degradation_control
+YOLO11s,0.810,0.764,0.605,0.759,0.747,0.724
+YOLOv8s,0.772,0.746,0.519,0.743,0.739,0.713
+R-CNN stock,0.419,0.257,0.252,0.253,0.230,0.195
+R-CNN long1024,0.597,0.328,0.180,0.316,0.320,0.131
+Matched control,0.776,0.714,0.548,0.711,0.693,0.663
+Anisotropic,0.789,0.731,0.743,0.725,0.722,0.657

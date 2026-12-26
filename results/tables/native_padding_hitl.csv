@@ -1,0 +1,6 @@
+model_policy,native,black_pad,mean_pad,black_minus_native,ci95_lower,ci95_upper
+YOLO11s,20.37,20.30,20.34,-0.08,-0.15,-0.01
+YOLOv8s,19.59,19.84,20.21,0.25,0.16,0.34
+Faster R-CNN stock,8.96,7.42,7.30,-1.54,-1.97,-1.11
+Faster R-CNN long1024,15.27,15.31,15.33,0.04,-0.08,0.17
+R-CNN long1600,8.80,8.68,8.71,-0.12,-0.25,0.01

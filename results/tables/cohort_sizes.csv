@@ -1,0 +1,6 @@
+dataset,release_images,calibration_images,evaluated_images
+DENTEX,634,122,126
+AKUDENTAL,333,150,173
+UFBA-425,425,150,273
+OPG,250,100,144
+HITL v1,598,,588
